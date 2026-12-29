@@ -1,65 +1,47 @@
-# Hi there 👋 I'm Blue, a software developer with a knack for problem-solving and a passion for learning. 🌟
-<p align="center">
-    <img src="https://github-readme-widget-one.vercel.app/api/pet" width="120" />
+<p>
+  <a href="https://www.mavscript.blue">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=mavscriptblu&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179651794%3Fu%3D596b48f7a31dc50a30d6ca382ef8939d478ee350%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=mavscriptblu&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F179651794%3Fu%3D596b48f7a31dc50a30d6ca382ef8939d478ee350%26v%3D4&amp;mode=light" alt="mavscriptblu — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
 </p>
 
+<p>
+  <a href="https://www.mavscript.blue"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=site&amp;i=0&amp;mode=light" alt="www.mavscript.blue" height="32"></picture></a>
+  <a href="https://github.com/mavscriptblu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=github&amp;i=1&amp;mode=light" alt="@mavscriptblu" height="32"></picture></a>
+  <a href="https://github.com/MavScriptBlu/se_project_spots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=se_project_spots&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=flagship&amp;i=2&amp;r=se_project_spots&amp;mode=light" alt="se_project_spots" height="32"></picture></a>
+  <a href="https://github.com/mavscriptblu?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=mavscriptblu&amp;skin=blueprint-cad&amp;k=repos&amp;i=3&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-## About Me
-I'm based in Wisconsin and enjoy working on various projects that challenge my skills and expand my knowledge. I'm particularly interested in web development, software engineering, and anything related to coding. When I'm not coding, you can find me exploring new technologies, reading, or enjoying the great outdoors.
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=mavscriptblu&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=mavscriptblu&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-## Technologies and Tools
-Here are some of the technologies and tools I work with:
-- **Languages**: JavaScript, HTML, CSS
-- **Frameworks and Libraries**: React, Node.js, Express
-- **Tools and Platforms**: Git, GitHub, VSCode
-- **Other Skills**: Form Validation, Object-Oriented Programming (OOP)
+<p>
+  <a href="https://github.com/MavScriptBlu/se_project_spots"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=0&amp;r=se_project_spots&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=0&amp;r=se_project_spots&amp;mode=light" alt="se_project_spots" width="49%"></picture></a>&nbsp;<a href="https://github.com/MavScriptBlu/se_project_coffeeshop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=1&amp;r=se_project_coffeeshop&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=1&amp;r=se_project_coffeeshop&amp;mode=light" alt="se_project_coffeeshop" width="49%"></picture></a>
+</p>
 
- <a href="https://app.daily.dev/mavscript"><img src="./devcard.png" width="356" alt="Blue's Dev Card"/></a>
+<p>
+  <a href="https://github.com/MavScriptBlu/se_project_todo-app"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=2&amp;r=se_project_todo-app&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=2&amp;r=se_project_todo-app&amp;mode=light" alt="se_project_todo-app" width="49%"></picture></a>&nbsp;<a href="https://github.com/MavScriptBlu/se_project_react"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=3&amp;r=se_project_react&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=mavscriptblu&amp;skin=blueprint-cad&amp;i=3&amp;r=se_project_react&amp;mode=light" alt="se_project_react" width="49%"></picture></a>
+</p>
 
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=mavscriptblu&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=mavscriptblu&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
+<p>
+  <a href="https://github.com/mavscriptblu"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=mavscriptblu&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=mavscriptblu&amp;skin=blueprint-cad&amp;mode=light" alt="mavscriptblu's contribution space shooter" width="100%"></picture></a>
+</p>
 
-## Projects
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mavscriptblu">GitSkins</a></sub>
 
-### Simple Todo App
-- A user-friendly Todo application designed for efficient task management.
-- **Features**:
-  - Form validation ensures valid input for task names and optional due dates.
-  - Unique IDs assigned to tasks using the `uuid` package for precise identification.
-  - Add & delete todos seamlessly.
-- **Technologies**:
-  - JavaScript (ES6+): Modern coding practices with classes and modules.
-  - HTML & CSS: Clean and responsive user interface design.
-  - Modular structure for organized components.
-- **Deployment**: Live on GitHub Pages for easy access and demo:  
-  [View Project](https://github.com/iiBamBlue/se_project_todo-app)
+<!-- gitskins:architecture -->
+### How [seprojectspots](https://github.com/MavScriptBlu/se_project_spots) works
 
-### SE Project Spots
-- A project showcasing unique spots through creative and interactive designs.
-- **Recent Updates**:
-  - Fully responsive design for both desktop and mobile views.
-  - Improved CSS and layout for the delete modal.
-  - Enhanced functionality for the avatar edit button across all screens.
-- Highlights advanced CSS techniques and JavaScript integration for dynamic user experiences.  
-[View Project](https://github.com/iiBamBlue/se_project_spots)
+Spots is a browser front-end for a photo-spot board.
 
-### Craft & Brew Cafe
-- A beautifully designed coffee shop website created as part of my Software Engineering journey.
-- **Key Features**:
-  - Semantic HTML5 ensures accessibility and proper structure for the website.
-  - CSS animation & transformations add engaging visual effects and interactivity.
-  - Custom form design crafted with attention to usability and aesthetics.
-  - Flat BEM file structure ensures organized, scalable, and easy-to-maintain code.
-- **Recent Updates**:
-  - Updated the site's title and hover colors in the navigation.
-  - Enhanced design, including personalized "recipes" and plans for mock videos.
-  - Renamed the coffee shop and added a unique slogan and description.
-- **Deployment**: Live hosting via GitHub Pages for seamless user experience.  
-  [View Project](https://github.com/iiBamBlue/se_project_coffeeshop)
+<a href="https://github.com/MavScriptBlu/se_project_spots"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/repo-diagram/image?owner=MavScriptBlu&amp;repo=se_project_spots&amp;theme=dark&amp;v=1798226810637">
+  <img alt="Architecture diagram of MavScriptBlu/seprojectspots" src="https://www.gitskins.com/api/repo-diagram/image?owner=MavScriptBlu&amp;repo=se_project_spots&amp;theme=light&amp;v=1798226810637">
+</picture></a>
 
-## Get in Touch
-Feel free to reach out if you have any questions, collaboration ideas, or just want to say hi!  
-Link Removed for Security
-
----
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/Z8Z0LE3N)
+<sub>Drawn from the code by <a href="https://www.gitskins.com">GitSkins</a></sub>
+<!-- /gitskins:architecture -->
